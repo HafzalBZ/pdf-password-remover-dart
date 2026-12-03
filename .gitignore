@@ -2,6 +2,7 @@
 target/
 .gradle/
 .dart_tool/
+pubspec.lock
 build/
 **/obj/
 **/bin/Debug/
