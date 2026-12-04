@@ -1,6 +1,6 @@
 name: pdf_password_remover
 description: Unlock a local PDF with a supplied password using qpdf.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/HafzalBZ/pdf-password-remover-dart
 environment:
   sdk: '>=3.3.0 <4.0.0'
